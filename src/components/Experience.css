@@ -1,0 +1,112 @@
+.experience {
+    padding: 5rem 0;
+    min-height: 80vh;
+    /* Give it some space */
+}
+
+.experience-card {
+    background-color: var(--white);
+    border-radius: var(--radius);
+    padding: 3rem;
+    box-shadow: var(--shadow);
+    max-width: 900px;
+    margin: 0 auto;
+    border-left: 5px solid var(--accent-primary);
+    transition: transform 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.exp-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1.5rem;
+}
+
+.exp-icon {
+    background-color: var(--bg-primary);
+    padding: 1rem;
+    border-radius: 50%;
+    color: var(--accent-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exp-role-info {
+    flex: 1;
+}
+
+.exp-company {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.exp-position {
+    font-size: 1.1rem;
+    color: var(--accent-secondary);
+    font-weight: 500;
+}
+
+.exp-date {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #666;
+    font-size: 0.95rem;
+    background-color: var(--bg-primary);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+.icon-inline {
+    margin-bottom: 2px;
+}
+
+.exp-body {
+    color: #444;
+}
+
+.exp-body p {
+    margin-bottom: 1rem;
+}
+
+.exp-body ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.exp-body li::marker {
+    color: var(--accent-primary);
+}
+
+@media (max-width: 768px) {
+    .experience {
+        padding: 3rem 0;
+    }
+
+    .experience-card {
+        padding: 1.5rem;
+    }
+
+    .exp-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .exp-date {
+        align-self: flex-start;
+    }
+}
